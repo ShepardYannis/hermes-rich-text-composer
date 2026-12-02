@@ -1,0 +1,6 @@
+name: hermes-rich-text-composer
+label: Hermes Rich Text Composer
+author: ShepardYannis
+version: "1.0.0"
+description: Rich-text editing in an independent Desktop panel with Markdown export.
+tags: [desktop, composer, markdown]
